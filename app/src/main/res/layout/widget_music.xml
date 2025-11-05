@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:gravity="center_vertical"
+    android:background="@drawable/widget_background">
+
+    <ImageView
+        android:id="@+id/widget_album_art"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ic_music"
+        android:contentDescription="Carátula del álbum"
+        android:layout_marginEnd="8dp" />
+
+    <TextView
+        android:id="@+id/widget_title"
+        android:layout_width="0dp"
+        android:layout_weight="1"
+        android:textColor="@android:color/white"
+        android:text="Canción no disponible"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_height="wrap_content" />
+
+    <ImageButton
+        android:id="@+id/widget_prev"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:src="@drawable/ic_skip_previous"
+        android:scaleType="fitCenter"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Anterior"
+        android:layout_marginStart="4dp" />
+
+    <ImageButton
+        android:id="@+id/widget_playpause"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_play"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Play/Pause" />
+
+    <ImageButton
+        android:id="@+id/widget_next"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:src="@drawable/ic_skip_next"
+        android:scaleType="fitCenter"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Siguiente" />
+
+    <ImageButton
+        android:id="@+id/widget_stop"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_stop"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="Stop" />
+</LinearLayout>

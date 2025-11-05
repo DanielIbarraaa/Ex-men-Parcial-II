@@ -1,0 +1,14 @@
+<resources>
+
+    <style name="MiReproductorConWidgetInteractivo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/md_theme_primary</item>
+    </style>
+
+    <!-- 🚀 DEFINICIÓN DEL ESTILO FALTANTE (Para la carátula del álbum) -->
+    <!-- Este estilo es el que el compilador no encontraba. -->
+    <style name="ShapeAppearance.App.CornerSquare" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <!-- Puedes usar "ShapeAppearance.Material3.SmallComponent" si usas Material 3 -->
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+</resources>
